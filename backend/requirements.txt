@@ -4,7 +4,7 @@ neo4j>=5.25.0
 pydantic>=2.9.0
 # older versions exist up through 0.0.20; loosen constraint to avoid install issues
 semantic-router>=0.0.20
-litellm>=1.50.0
+litellm>=1.83.7
 openai>=1.50.0
 websockets>=13.0
 pycrdt>=0.1
